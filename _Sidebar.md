@@ -1,5 +1,0 @@
-* [Jmxterm Maven site](http://dist.cyclopsgroup.org/projects/jmxterm/)
-* [Jmxterm Javadoc](http://dist.cyclopsgroup.org/projects/jmxterm/apidocs)
-* [JCli](https://github.com/jiaqi/jcli)
-* [Caff](https://github.com/jiaqi/caff)
-* [CyclopsGroup.org](http://www.cyclopsgroup.org)
