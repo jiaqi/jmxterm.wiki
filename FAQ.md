@@ -1,3 +1,16 @@
+### Q. Error of .jmxterm_history
+The latest Jmxterm code in git head did a major dependency update, especially an upgrade to JLine 3. If you see Jmxterm fails to start because of .jmxterm_history, remove your previous history file using (Unix)
+
+```
+rm ~/.jmxterm_history
+```
+
+or (Windows)
+
+```
+del %HOMEPATH%\.jmxterm_history
+```
+
 ### Q. Why jvms command doesn't work? What is it?
 A. "jvm" is a command that lists all running JVM processes on host under same run as user. This feature is not official exposed by JavaSE therefore the implementation is specific to the version of JDK and OS. It depends on JDK library which is not available in JRE. Please don't be surprised if it doesn't work on your OS or JDK version, but do let me know when it fails. Sorry for inconvenience.
 
