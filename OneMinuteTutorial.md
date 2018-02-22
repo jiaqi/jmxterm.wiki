@@ -2,7 +2,7 @@ The downloaded UBER jar runs out of box with `java -jar` command. Yes, there's n
 
 Just Download And Run `java -jar jmxterm-<VERSION>-uber.jar` without any option opens an interactive command line console where commands are self-explained. You will never get lost.
 
-```shell
+```
 jiaqi@happycow:~$ java -jar jmxterm-1.0.0-uber.jar
 Welcome to JMX terminal. Type "help" for available commands.
 ?$
@@ -21,4 +21,4 @@ been set
 * stands for all attributes. eg. get Attribute1 Attribute2 or get *
 ```
 
-Jmxterm can do a lot more. Check out UserManual for more complicated usage.
+Jmxterm can do a lot more. Check out [[UserManual]] for more complicated usage.
